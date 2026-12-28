@@ -64,5 +64,118 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-uier is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://uier.io/
+uier provides a free, open‑source website feedback and annotation tool that lets users collect client feedback, pin comments on live sites, and report bugs with screenshots. It integrates with GitHub, Linear, and coding agents, offering features such as real‑time collaboration, customizable comment threads, and export options. The platform is designed for developers and product teams to improve user experience and streamline issue tracking across web applications.
+
+**Areas:** Company · Feedback · Annotation · OpenSource · Collaboration
+
+## uier on APIs.io
+
+Everything profiled for uier is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/uier-io/](https://apis.io/providers/uier-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [uier Projects API](https://apis.io/apis/uier-io/uier-io-projects-api/) — The Projects API from uier, for projects.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [uier Agentic Access](https://apis.io/agentic-access/uier-io/uier-io-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Uier Io Context](https://apis.io/jsonld/uier-io/uier-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [uier API Rules](https://apis.io/rules/uier-io/uier-io-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [uier Authentication](https://apis.io/security/uier-io/uier-io-authentication/)
+- [uier Domain Security](https://apis.io/security/uier-io/uier-io-domain-security/)
+- [uier Vulnerability Disclosure](https://apis.io/security/uier-io/uier-io-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://uier.io/)
+- [Documentation](https://uier.io/guides)
+- [Getting started](https://uier.io/developers/api)
+- [API reference](https://uier.io/developers)
+- [Security](https://uier.io/security)
+- [Terms of service](https://uier.io/legal/terms-of-service)
+- [Privacy policy](https://uier.io/legal/privacy-policy)
+- [GitHub](https://github.com/signalco-io/)
+- [Status](https://uier.io/status)
+
+## API Evangelist rating
+
+**Kin Score 50.2** — developing · rubric 0.30.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 55.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 54.0 |
+| Access clarity | 17.0 |
+
+**Agent readiness 58.8** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/uier-io/](https://apis.io/providers/uier-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for uier: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/uier-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
